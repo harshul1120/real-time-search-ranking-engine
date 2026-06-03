@@ -278,23 +278,6 @@ Redis Cache
 
 ---
 
-## 📸 Demo
-
-### Search Page
-
-* Search queries
-* Ranked results
-* Live leaderboard
-* Event monitoring console
-
-Add screenshots here after deployment.
-
-```text
-docs/images/search-page.png
-docs/images/leaderboard.png
-```
-
----
 
 ## 💡 Why Kafka?
 
